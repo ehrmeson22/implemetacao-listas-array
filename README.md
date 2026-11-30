@@ -56,7 +56,3 @@ Para comparar com as operações manuais, importe `ListaManual` de `./src/ListaM
 ## Custo das operações
 
 Busca por valor, inserção no início/meio e remoção no início/meio podem percorrer ou deslocar vários elementos, então custam `O(n)`. Acesso por índice e consulta de tamanho custam `O(1)`. Adicionar no final costuma custar `O(1)`; ocasionalmente o array cresce e precisa de mais espaço.
-
-## Material de referência
-
-Implementação baseada nas operações e nos exemplos da seção “Implementação com Arrays” do [material de Listas](https://github.com/romulomenezesjr/edd-js/tree/main/03-estruturas-lineares/04-listas).
