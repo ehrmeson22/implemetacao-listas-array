@@ -1,5 +1,5 @@
-import { ListaComMetodos } from "./src/ListaComMetodos.js";
-import { ListaManual } from "./src/ListaManual.js";
+import { ListaComMetodos } from "./ListaComMetodos.js";
+import { ListaManual } from "./ListaManual.js";
 
 function demonstrarLista(nome, Lista) {
   console.log(`\n=== ${nome} ===`);
