@@ -1,6 +1,6 @@
 # Implementação de Listas com Arrays
 
-Este projeto implementa o TAD de lista apresentado no material do professor em duas versões. As duas guardam os elementos em um array do JavaScript e oferecem as mesmas operações; a diferença é como cada versão faz as alterações.
+Este projeto implementa o TAD de lista apresentado no material de aula. As duas guardam os elementos em um array do JavaScript e oferecem as mesmas operações; a diferença é como cada versão faz as alterações.
 
 ## Versões
 
